@@ -1,0 +1,57 @@
+# BEVFusion 端到端多任务感知系统 - 依赖包列表
+
+# PyTorch ecosystem
+torch>=1.10.0
+torchvision>=0.11.0
+
+# MMDetection3D ecosystem
+mmcv-full>=1.4.0,<1.7.0
+mmdet>=2.24.0,<3.0.0
+mmsegmentation>=0.20.0,<1.0.0
+mmdet3d>=1.0.0
+
+# Core dependencies
+numpy>=1.19.0
+scipy>=1.5.0
+scikit-learn>=0.24.0
+numba>=0.53.0
+
+# Visualization
+matplotlib>=3.3.0
+seaborn>=0.11.0
+opencv-python>=4.5.0
+pillow>=8.0.0
+imageio>=2.9.0
+imageio-ffmpeg
+
+# Data processing
+pyyaml>=5.4.0
+shapely>=1.7.0
+
+# Datasets
+nuscenes-devkit>=1.1.0
+
+# Tracking & Evaluation
+motmetrics>=1.2.0
+
+# Training & Logging
+tensorboard>=2.8.0
+tqdm>=4.60.0
+
+# Utilities
+fire>=0.4.0
+einops>=0.4.0
+
+# Optional: Deployment
+# onnx>=1.10.0
+# onnxruntime-gpu>=1.10.0
+
+# Optional: API Server
+# flask>=2.0.0
+# fastapi>=0.70.0
+# uvicorn>=0.15.0
+
+# Optional: ROS
+# rospy
+# sensor_msgs
+# vision_msgs

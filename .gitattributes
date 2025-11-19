@@ -1,0 +1,77 @@
+# Git属性配置 - 统一换行符处理
+# 用于跨平台开发时保持一致的文件格式
+
+# 自动检测文本文件并标准化换行符
+* text=auto
+
+# Python文件 - 使用LF
+*.py text eol=lf
+*.pyx text eol=lf
+*.pxd text eol=lf
+
+# Shell脚本 - 必须使用LF（Linux执行需要）
+*.sh text eol=lf
+
+# Batch脚本 - 使用CRLF（Windows需要）
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# C/C++/CUDA源码 - 使用LF
+*.c text eol=lf
+*.cc text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.cu text eol=lf
+*.cuh text eol=lf
+
+# 配置文件 - 使用LF
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.cfg text eol=lf
+*.ini text eol=lf
+
+# 文档 - 使用LF
+*.md text eol=lf
+*.txt text eol=lf
+*.rst text eol=lf
+
+# 数据文件 - 使用LF
+*.csv text eol=lf
+*.tsv text eol=lf
+
+# 二进制文件 - 不处理
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mov binary
+*.mp4 binary
+*.mp3 binary
+*.flv binary
+*.fla binary
+*.swf binary
+*.gz binary
+*.zip binary
+*.7z binary
+*.ttf binary
+*.eot binary
+*.woff binary
+*.woff2 binary
+*.pyc binary
+*.pth binary
+*.pkl binary
+*.npy binary
+*.npz binary
+*.so binary
+*.dll binary
+*.dylib binary
+
+# Git相关
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.gitmodules text eol=lf
